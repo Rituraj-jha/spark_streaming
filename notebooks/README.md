@@ -41,11 +41,11 @@ When 2016 Data Loaded
 
 Bronze snapshot: 
 
-![alt text](<docs/Screenshot 2025-11-11 163918.png>)
+![alt text](<docs/Screenshot 2025-11-11 172036.png>)
 
 Silver snapshot: 
 
-![alt text](<docs/Screenshot 2025-11-11 163918-1.png>)
+![alt text](<docs/Screenshot 2025-11-11 172055.png>)
 
 Gold snapshot: 
 
