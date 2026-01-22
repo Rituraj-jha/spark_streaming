@@ -1,0 +1,4 @@
+[35m.gitignore[m[36m:[m# password, private keys, and other [1;31msecret[ms. These should not be part of version
+[35mnotebooks/README.md[m[36m:[mOptional: Azure Key Vault + Databricks [1;31msecret[m scopes for secure key storage
+[35mnotebooks/README.md[m[36m:[mCurrent helper uses AES/ECB (compatibility). Replace with AES/GCM + [1;31msecret[m scopes for production use.
+[35mnotebooks/README.md[m[36m:[mDo not commit hard-coded [1;31msecret[ms; rotate keys via Key Vault/[1;31msecret[m scopes.
